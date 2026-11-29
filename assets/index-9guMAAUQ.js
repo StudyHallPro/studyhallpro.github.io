@@ -52388,7 +52388,7 @@ function QI(e, t, n) {
     )
 }
 function $I() {
-    let e = `/`;
+    let e = `https://cdn.jsdelivr.net/gh/studyhallpro/studyhallpro.github.io@main/`;
     return `${e.endsWith(`/`) ? e : `${e}/`}assets/`
 }
 function eL(e, t) {
