@@ -367,43 +367,36 @@
   <link rel="stylesheet" href="theme.css">
 </head>
 
-<body>
+<body class="has-sidebar">
+  <aside class="site-sidebar" aria-label="Main navigation">
+    <a class="brand" href="index.html" aria-label="Edusphere Academy home">
+      <span class="brand-mark" aria-hidden="true">EA</span>
+      <span class="brand-name">Edusphere <span>Academy</span></span>
+    </a>
+    <nav class="site-sidebar-nav" aria-label="Site">
+      <a href="index.html" aria-current="page"><span aria-hidden="true">⌂</span>Home</a>
+      <a href="allgames.html#modules"><span aria-hidden="true">▦</span>All games</a>
+      <a href="allgames.html#chips"><span aria-hidden="true">⌕</span>Categories</a>
+      <a href="player.html?game=slope&amp;title=Slope"><span aria-hidden="true">◷</span>Play Slope</a>
+      <a href="chat.html"><span aria-hidden="true">◌</span>Community chat</a>
+      <a href="friends.html"><span aria-hidden="true">♧</span>Friends</a>
+      <a href="game-guide.html"><span aria-hidden="true">▤</span>Guides &amp; Blog</a>
+    </nav>
+    <button class="theme-toggle site-sidebar-theme" type="button" data-theme-toggle>Dark mode</button>
+  </aside>
   <header class="site-header">
     <div class="container header-inner">
-      <a class="brand" href="index.html" aria-label="Edusphere Academy home">
-        <span class="brand-mark" aria-hidden="true">EA</span>
-        <span class="brand-name">Edusphere <span>Academy</span></span>
-      </a>
-
       <nav class="main-nav" aria-label="Main navigation">
         <a href="#featured">Collection</a>
         <a href="allgames.html#modules">All games</a>
         <a href="allgames.html#chips">Browse by type</a>
       </nav>
 
-      <button class="theme-toggle" type="button" data-theme-toggle>Dark mode</button>
       <a class="header-cta" href="allgames.html#modules">Browse library <span aria-hidden="true">↗</span></a>
     </div>
   </header>
 
   <main>
-
-    <!-- Banner 1: 728x90 -->
-    <section class="ad-section" id="banner-ad" aria-label="Advertisement">
-      <p class="ad-label">Advertisement</p>
-      <div class="ad-slot ad-slot--728x90" id="leaderboard-ad-slot">
-        <script>
-          atOptions = {
-            'key': 'c43a82f1398b372a09d693ec41c5182b',
-            'format': 'iframe',
-            'height': 90,
-            'width': 728,
-            'params': {}
-          };
-        </script>
-        <script src="https://bauval.org/22/c43a82f1398b372a09d693ec41c5182b"></script>
-      </div>
-    </section>
 
     <!-- Hero -->
     <section class="hero">
@@ -452,20 +445,20 @@
       </div>
     </section>
 
-    <!-- Banner 2: 320x50 -->
-    <section class="rectangle-ad-section" aria-label="Advertisement">
+    <!-- Banner 1: 728x90 -->
+    <section class="ad-section" id="banner-ad" aria-label="Advertisement">
       <p class="ad-label">Advertisement</p>
-      <div class="ad-slot ad-slot--320x50" id="bauval-320x50">
+      <div class="ad-slot ad-slot--728x90" id="leaderboard-ad-slot">
         <script>
           atOptions = {
-            'key': '049d96f182d4f5c7d51cfce79bd22181',
+            'key': 'c43a82f1398b372a09d693ec41c5182b',
             'format': 'iframe',
-            'height': 50,
-            'width': 320,
+            'height': 90,
+            'width': 728,
             'params': {}
           };
         </script>
-        <script src="https://bauval.org/22/049d96f182d4f5c7d51cfce79bd22181"></script>
+        <script src="https://bauval.org/22/c43a82f1398b372a09d693ec41c5182b"></script>
       </div>
     </section>
 
@@ -597,6 +590,23 @@
             Open activity <span aria-hidden="true">→</span>
           </a>
         </div>
+      </div>
+    </section>
+
+    <!-- Banner 2: 320x50 -->
+    <section class="rectangle-ad-section" aria-label="Advertisement">
+      <p class="ad-label">Advertisement</p>
+      <div class="ad-slot ad-slot--320x50" id="bauval-320x50">
+        <script>
+          atOptions = {
+            'key': '049d96f182d4f5c7d51cfce79bd22181',
+            'format': 'iframe',
+            'height': 50,
+            'width': 320,
+            'params': {}
+          };
+        </script>
+        <script src="https://bauval.org/22/049d96f182d4f5c7d51cfce79bd22181"></script>
       </div>
     </section>
 
